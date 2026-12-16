@@ -238,7 +238,7 @@ export function renderDrawer() {
   drawer.innerHTML = `
     <div class="drawer-top">
       <span class="logo-tile"><img class="logo-mark-img" src="logo-mark.png" alt="" width="68" height="44" /></span>
-      <span class="logo-word">ShopNest</span>
+      <span class="logo-word">RS Collection Shop</span>
       <button class="drawer-close" id="drawerCloseBtn" aria-label="Close menu">✕</button>
     </div>
     ${profileBlock}
@@ -510,7 +510,7 @@ export function render() {
   // short "loading" note instead of the shop — otherwise the
   // shop flashes for a second and then jumps to the login page.
   if (!isAuthReady()) {
-    appArea.innerHTML = `<div class="loading-box"><p>Loading ShopNest...</p></div>`;
+    appArea.innerHTML = `<div class="loading-box"><p>Loading RS Collection Shop...</p></div>`;
     return;
   }
   // Login first: once Firebase has told us who is signed in,
