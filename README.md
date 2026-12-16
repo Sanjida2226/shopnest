@@ -1,6 +1,6 @@
 <div align="center">
 
-![RS Collection Shop](logo-mark.png)
+<img src="logo.png" alt="RS Collection Shop logo" width="220" />
 
 # RS Collection Shop — a Daraz-like online shop for Bangladesh
 
