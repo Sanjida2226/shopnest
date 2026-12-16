@@ -1,8 +1,8 @@
 <div align="center">
 
-![ShopNest](logo.png)
+![RS Collection Shop](logo-mark.png)
 
-# ShopNest — a Daraz-like online shop for Bangladesh
+# RS Collection Shop — a Daraz-like online shop for Bangladesh
 
 **Shop smart. Live better.** Best prices in Bangladesh, cash on delivery,
 and 20% off your first order with code `BLACK20`.
@@ -18,9 +18,9 @@ and 20% off your first order with code `BLACK20`.
 
 ---
 
-## What is ShopNest?
+## What is RS Collection Shop?
 
-ShopNest is a full eCommerce website, built Daraz-style for Bangladeshi
+RS Collection Shop is a full eCommerce website, built Daraz-style for Bangladeshi
 shoppers. It has **450 products in 15 categories** (30 products in each),
 a Flash Sale with a live countdown, product search and filters, a cart,
 checkout with cash on delivery, order tracking, and a separate Admin
@@ -153,7 +153,7 @@ and `--cream` for the page background.
 
 ## Firebase setup (so login and orders work online)
 
-The shop already has a Firebase project set up: ShopNest, project id
+The shop already has a Firebase project set up: RS Collection Shop, project id
 `shopnest-76167`, free Spark plan.
 
 If you ever need to set it up again from scratch:
