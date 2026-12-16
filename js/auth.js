@@ -375,7 +375,7 @@ const DECO_STAR = `<svg class="deco-float d3" width="22" height="22" viewBox="0 
 // floating decorations around it. Used on the welcome and
 // login pages, where the logo has room to breathe.
 function logoGraphicCardHtml() {
-  return `<div class="logo-graphic-card">${DECO_BAG}${DECO_CART}${DECO_STAR}<img src="logo-mark.png" alt="RS Collection Shop — Shop Smart. Live Better." width="480" height="240" /></div>`;
+  return `<div class="logo-graphic-card">${DECO_BAG}${DECO_CART}${DECO_STAR}<img src="logo.png" alt="RS Collection Shop — Shop Smart. Live Better." width="480" height="240" /></div>`;
 }
 
 // Make text safe to put into the page.
