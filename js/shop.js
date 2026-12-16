@@ -237,7 +237,7 @@ export function renderDrawer() {
 
   drawer.innerHTML = `
     <div class="drawer-top">
-      <span class="logo-tile"><img class="logo-mark-img" src="logo-mark.png" alt="" width="68" height="44" /></span>
+      <span class="logo-tile"><img class="logo-mark-img" src="logo.png" alt="RS Collection Shop logo" width="46" height="46" /></span>
       <span class="logo-word">RS Collection Shop</span>
       <button class="drawer-close" id="drawerCloseBtn" aria-label="Close menu">✕</button>
     </div>
