@@ -229,12 +229,12 @@ body.dark .empty-state p:first-child{color:#f3f4f6}
 
 /* ----- LOGO + LOGIN PAGES PART ----- */
 
-/* The header logo: the cart+house mark sits on a light graphic
+/* The header logo: the RS Collection Shop logo (logo.png) sits on a light graphic
    tile with a soft shadow, next to the wordmark. The tile keeps
    the mark crisp and stops the white logo background clashing
    with the header. */
-.logo-tile{position:relative;flex:none;width:58px;height:52px;border-radius:14px;background:linear-gradient(135deg,#ffffff,#fff1e6);border:1px solid #ffe4d6;box-shadow:0 4px 14px rgba(249,115,22,.18);display:flex;align-items:center;justify-content:center}
-.logo-mark-img{height:42px;width:auto;display:block}
+.logo-tile{position:relative;flex:none;width:60px;height:60px;border-radius:14px;background:linear-gradient(135deg,#ffffff,#fff1e6);border:1px solid #ffe4d6;box-shadow:0 4px 14px rgba(249,115,22,.18);display:flex;align-items:center;justify-content:center}
+.logo-mark-img{height:54px;width:54px;object-fit:contain;border-radius:10px;display:block}
 .logo-sparkle{position:absolute;top:-4px;right:-4px}
 .logo-text{display:flex;flex-direction:column;line-height:1.05;align-items:flex-start}
 .logo-word{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:26px;font-weight:800;letter-spacing:-.01em}
@@ -340,8 +340,8 @@ body.dark .footer-logo{background:#fff}
 .side-drawer{position:fixed;top:0;left:0;bottom:0;width:300px;max-width:88vw;background:linear-gradient(180deg,#0b2447,#102a43 60%,#0b2447);color:#fff;z-index:100;transform:translateX(-102%);transition:transform .28s ease;overflow-y:auto;box-shadow:8px 0 30px rgba(0,0,0,.35);padding:18px 16px 24px}
 .side-drawer.open{transform:translateX(0)}
 .drawer-top{display:flex;align-items:center;gap:10px;padding:2px 4px 14px;border-bottom:1px solid rgba(255,255,255,.14)}
-.drawer-top .logo-tile{width:46px;height:42px}
-.drawer-top .logo-mark-img{height:34px}
+.drawer-top .logo-tile{width:52px;height:52px}
+.drawer-top .logo-mark-img{height:46px;width:46px}
 .drawer-top .logo-word{font-size:22px}
 .drawer-close{margin-left:auto;background:rgba(255,255,255,.12);color:#fff;box-shadow:none;width:34px;height:34px;border-radius:50%;padding:0;font-size:15px}
 .drawer-profile{text-align:center;padding:18px 8px 14px;border-bottom:1px solid rgba(255,255,255,.14)}
